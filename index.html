@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="NOVA Restaurant — delicious food, made fresh.">
+  <title>NOVA Restaurant | Fresh. Bold. Delicious.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">N</span><span>NOVA<span class="gold">.</span><small>RESTAURANT</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="openCart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">GOOD FOOD. GOOD MOOD.</p>
+        <h1>Fresh taste.<br><span class="gold">Bold moments.</span></h1>
+        <p class="hero-copy">Made with care, served with passion. Discover your new favourite meal at NOVA.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#menu">Explore menu</a><a class="text-link" href="#about">Discover NOVA <span>↗</span></a></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative restaurant food illustration">
+        <div class="art-glow"></div><div class="plate"><div class="burger"><div class="bun-top">•• • •</div><div class="lettuce"></div><div class="patty"></div><div class="cheese"></div><div class="bun-bottom"></div></div></div>
+        <span class="art-tag">MADE FRESH DAILY</span><span class="art-number">01 / NOVA</span>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span>✳ &nbsp; FRESH INGREDIENTS</span><span>EST. 2026</span></div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading"><div><p class="eyebrow">WHAT WE SERVE</p><h2>Our <span class="gold">menu.</span></h2></div><p class="section-intro">Simple ingredients. Big flavour.<br>Find something you’ll love.</p></div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All items</button><button class="filter" data-filter="burgers">Burgers</button><button class="filter" data-filter="pizza">Pizza</button><button class="filter" data-filter="salads">Salads</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="food-card" data-category="burgers"><div class="food-image burger-image"><span class="food-emoji">🍔</span><span class="popular">POPULAR</span></div><div class="food-info"><div><h3>Classic Burger</h3><p>Beef patty, cheese, lettuce & house sauce.</p></div><div class="food-buy"><strong>900 DA</strong><button class="add-button" data-id="classic">+</button></div></div></article>
+        <article class="food-card" data-category="pizza"><div class="food-image pizza-image"><span class="food-emoji">🍕</span></div><div class="food-info"><div><h3>Golden Pizza</h3><p>Tomato, mozzarella, basil & olive oil.</p></div><div class="food-buy"><strong>1200 DA</strong><button class="add-button" data-id="pizza">+</button></div></div></article>
+        <article class="food-card" data-category="salads"><div class="food-image salad-image"><span class="food-emoji">🥗</span></div><div class="food-info"><div><h3>Garden Salad</h3><p>Fresh greens, tomato, cucumber & dressing.</p></div><div class="food-buy"><strong>650 DA</strong><button class="add-button" data-id="salad">+</button></div></div></article>
+        <article class="food-card" data-category="burgers"><div class="food-image double-image"><span class="food-emoji">🍔</span></div><div class="food-info"><div><h3>Double Smash</h3><p>Two beef patties, cheddar & pickles.</p></div><div class="food-buy"><strong>1300 DA</strong><button class="add-button" data-id="double">+</button></div></div></article>
+        <article class="food-card" data-category="pizza"><div class="food-image spicy-image"><span class="food-emoji">🍕</span></div><div class="food-info"><div><h3>Spicy Slice</h3><p>Chicken, peppers, cheese & spicy sauce.</p></div><div class="food-buy"><strong>1400 DA</strong><button class="add-button" data-id="spicy">+</button></div></div></article>
+        <article class="food-card" data-category="salads"><div class="food-image fresh-image"><span class="food-emoji">🥑</span></div><div class="food-info"><div><h3>Avocado Bowl</h3><p>Avocado, greens, corn & lemon dressing.</p></div><div class="food-buy"><strong>850 DA</strong><button class="add-button" data-id="avocado">+</button></div></div></article>
+      </div>
+    </section>
+
+    <section class="story-section" id="about"><div class="story-symbol">N<span>.</span></div><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Made for the<br><span class="gold">love of food.</span></h2><p class="story-copy">At NOVA, we believe great food brings people together. We focus on fresh ingredients, generous flavour and a welcoming experience — every single day.</p><a href="#contact" class="text-link">Come say hello <span>↗</span></a></div></section>
+
+    <section class="contact-section" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Your table<br>is <span class="gold">waiting.</span></h2><p>Questions, reservations or a quick hello — we’d love to hear from you.</p><a class="btn btn-gold" id="reserveButton" href="#">Make a reservation</a><small>Replace the WhatsApp number in script.js with your restaurant number.</small></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">N</span><span>NOVA<span class="gold">.</span><small>RESTAURANT</small></span></a><span>© 2026 NOVA Restaurant. All rights reserved.</span><a href="#home">Back to top ↑</a></footer>
+
+  <div class="overlay" id="cartOverlay" aria-hidden="true">
+    <aside class="cart-panel" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-head"><div><p class="eyebrow">YOUR ORDER</p><h2 id="cartTitle">Shopping cart</h2></div><button class="close-cart" id="closeCart" aria-label="Close cart">×</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Your cart is empty. Add something delicious!</p></div>
+      <div class="cart-footer"><div class="total-line"><span>Total</span><strong id="cartTotal">0 DA</strong></div><button class="btn btn-gold checkout" id="checkoutButton">Order via WhatsApp</button><p class="cart-note">Your order will be sent to the restaurant to confirm.</p></div>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
